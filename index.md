@@ -15,6 +15,8 @@ I am also an ACL Member and serve as the reviewer for several AI conferences and
 
 
 ## News
+- **[Dec. 2026]** One first-author paper has been accepted by **ICLR 2027 (Core A\*, CCF-A) @ California**, thanks for co-authors!
+
 - **[Oct. 2026]** I am glad to win the Chinese National Scholarship!
 
 - **[Sept. 2026]** One first-author paper has been accepted by **NeurIPS 2026 (Core A\*, CCF-A) @ Sydney**, thanks for co-authors!
