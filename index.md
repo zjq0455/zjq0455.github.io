@@ -12,7 +12,8 @@ My research focuses on **Model Quantization, Efficient Inference/Training and LL
 
 I am also an ACL Member and serve as the reviewer for several AI conferences and journals such as NeurIPS, ICLR, ICML, ACL, EMNLP, AAAI and TCSVT.
 
-<font color="red">Currently, I'm looking for PostDoc opportunity about Efficient AI.</font>
+<font color="red">**Currently, I'm looking for PostDoc opportunity about Efficient AI.**</font>
+
 
 
 
