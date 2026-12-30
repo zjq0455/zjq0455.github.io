@@ -32,8 +32,6 @@ I am also an ACL Member and serve as the reviewer for several AI conferences and
 
 - **[May. 2025]** One first-author paper has been accepted by **ACL 2025 (Core A\*, CCF-A) @ Vienna**, thanks for co-authors!
 
-- **[Feb. 2025]** Two first-author papers has been published on Arxiv.
-
 - **[Aug. 2024]** It's my first time to go abroad (Bangkok, Thailand) and give an oral&poster presentation at an international academic conference (ACL 2024). What an amazing experience!
 
 - **[May. 2024]** One first-author paper has been accepted by **ACL 2024 (Core A\*, CCF-A) @ Bangkok**, thanks for co-authors!
