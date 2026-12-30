@@ -57,7 +57,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title">A Unified and Learnable Framework to Post-training Quantization for Transformer-based Large Foundation Models</div> 
+    <div class="title">LRQuant+: A Unified and Learnable Framework to Post-training Quantization for Transformer-based Large Foundation Models</div> 
     <div class="author"><strong>Jiaqi Zhao</strong>, Chao Zeng, Ming Wang, Linxuan Han, Yuzhang Shang, Miao Zhang*, Liqiang Nie.</div>
     <div class="periodical"><em><strong>IEEE TPAMI</strong>, Aug. 2025.</em></div>
 <!--     <div class="links">
